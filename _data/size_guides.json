@@ -2296,5 +2296,250 @@
         "clean_notice": "<p>This size guide shows product measurements taken when products are laid flat. Actual product measurements may vary by up to 1\" because they&rsquo;re custom-made by hand.</p>"
       }
     ]
+  },
+  "Bella + Canvas 3001Y Youth Short Sleeve Tee": {
+    "catalog_product_id": 307,
+    "available_sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "inches": [
+      {
+        "type": "measure_yourself",
+        "unit": "inches",
+        "description": "<p>Measurements are provided by suppliers.</p>\n<p>Product measurements may vary by up to 2<span style=\"font-family: Arial; font-size: 13px; text-align: center; white-space: pre-wrap;\">&Prime;</span> (5 cm).</p>",
+        "image_url": "https://files.cdn.printful.com/upload/measure-yourself/46/46c83e150df87918a3c46aa783c0ad7a_l?v=1652962719",
+        "image_description": "<h6><strong>A Length</strong></h6>\n<p dir=\"ltr\"><span id=\"docs-internal-guid-a3ac3082-7fff-5f98-2623-3eb38d5f43a1\">Place the end of the tape beside the collar at the top of the tee (Highest Point Shoulder). Pull the tape measure t</span><span id=\"docs-internal-guid-a3ac3082-7fff-5f98-2623-3eb38d5f43a1\">o the bottom of the shirt.</span></p>\n<h6>B Chest</h6>\n<p dir=\"ltr\">Measure yourself around the fullest part of your chest. Keep the tape measure horizontal.</p>",
+        "measurements": [
+          {
+            "type_label": "Length",
+            "values": [
+              {
+                "size": "S",
+                "value": "20.88"
+              },
+              {
+                "size": "M",
+                "value": "22.13"
+              },
+              {
+                "size": "L",
+                "value": "23.38"
+              },
+              {
+                "size": "XL",
+                "value": "24.38"
+              }
+            ],
+            "display_label": "Length"
+          },
+          {
+            "type_label": "Chest",
+            "values": [
+              {
+                "size": "S",
+                "min_value": "28",
+                "max_value": "32"
+              },
+              {
+                "size": "M",
+                "min_value": "32",
+                "max_value": "36"
+              },
+              {
+                "size": "L",
+                "min_value": "36",
+                "max_value": "38"
+              },
+              {
+                "size": "XL",
+                "min_value": "38",
+                "max_value": "40"
+              }
+            ],
+            "display_label": "Chest"
+          }
+        ],
+        "local_image_url": "/assets/images/size_guides/cat_307_measure_yourself.png",
+        "clean_description": "<div style=\\\"font-weight:700; color:#111827; margin-top:0.5rem; font-size:0.92rem;\\\"><strong>A Length</strong></div> <p>Place the end of the tape beside the collar at the top of the tee (Highest Point Shoulder). Pull the tape measure to the bottom of the shirt.</p> <div style=\\\"font-weight:700; color:#111827; margin-top:0.5rem; font-size:0.92rem;\\\">B Chest</div> <p>Measure yourself around the fullest part of your chest. Keep the tape measure horizontal.</p>",
+        "clean_notice": "<p>Measurements are provided by suppliers.</p> <p>Product measurements may vary by up to 2&Prime; (5 cm).</p>"
+      },
+      {
+        "type": "product_measure",
+        "unit": "inches",
+        "description": "<p dir=\"ltr\">Measurements are provided by our suppliers. Product measurements may vary by up to 2\" (5 cm).</p>\n<p dir=\"ltr\">Pro tip! Measure one of your products at home and compare with the measurements you see in this guide.</p>",
+        "image_url": "https://files.cdn.printful.com/upload/product-measure/b7/b71f8ce5b2d8a2b15d0d99efa45cbbbf_l?v=1652962719",
+        "image_description": "<h6 dir=\"ltr\">A Length</h6>\n<p dir=\"ltr\"><span id=\"docs-internal-guid-a3ac3082-7fff-5f98-2623-3eb38d5f43a1\">Place the end of the tape beside the collar at the top of the tee (Highest Point Shoulder). Pull the tape measure to the bottom of the shirt.</span></p>\n<h6 dir=\"ltr\">B Width</h6>\n<p dir=\"ltr\">Place the end of the tape at the seam under the sleeve and pull the tape measure across the shirt to the seam under the opposite sleeve.</p>",
+        "measurements": [
+          {
+            "type_label": "Length",
+            "values": [
+              {
+                "size": "S",
+                "value": "20.88"
+              },
+              {
+                "size": "M",
+                "value": "22.13"
+              },
+              {
+                "size": "L",
+                "value": "23.38"
+              },
+              {
+                "size": "XL",
+                "value": "24.38"
+              }
+            ],
+            "display_label": "Length"
+          },
+          {
+            "type_label": "Width",
+            "values": [
+              {
+                "size": "S",
+                "value": "15.25"
+              },
+              {
+                "size": "M",
+                "value": "16.25"
+              },
+              {
+                "size": "L",
+                "value": "17.25"
+              },
+              {
+                "size": "XL",
+                "value": "18.25"
+              }
+            ],
+            "display_label": "Width"
+          }
+        ],
+        "local_image_url": "/assets/images/size_guides/cat_307_product_measure.png",
+        "clean_description": "<div style=\\\"font-weight:700; color:#111827; margin-top:0.5rem; font-size:0.92rem;\\\">A Length</div> <p>Place the end of the tape beside the collar at the top of the tee (Highest Point Shoulder). Pull the tape measure to the bottom of the shirt.</p> <div style=\\\"font-weight:700; color:#111827; margin-top:0.5rem; font-size:0.92rem;\\\">B Width</div> <p>Place the end of the tape at the seam under the sleeve and pull the tape measure across the shirt to the seam under the opposite sleeve.</p>",
+        "clean_notice": "<p>Measurements are provided by our suppliers. Product measurements may vary by up to 2\" (5 cm).</p> <p>Pro tip! Measure one of your products at home and compare with the measurements you see in this guide.</p>"
+      }
+    ],
+    "cm": [
+      {
+        "type": "measure_yourself",
+        "unit": "cm",
+        "description": "<p>Measurements are provided by suppliers.</p>\n<p>Product measurements may vary by up to 2<span style=\"font-family: Arial; font-size: 13px; text-align: center; white-space: pre-wrap;\">&Prime;</span> (5 cm).</p>",
+        "image_url": "https://files.cdn.printful.com/upload/measure-yourself/46/46c83e150df87918a3c46aa783c0ad7a_l?v=1652962719",
+        "image_description": "<h6><strong>A Length</strong></h6>\n<p dir=\"ltr\"><span id=\"docs-internal-guid-a3ac3082-7fff-5f98-2623-3eb38d5f43a1\">Place the end of the tape beside the collar at the top of the tee (Highest Point Shoulder). Pull the tape measure t</span><span id=\"docs-internal-guid-a3ac3082-7fff-5f98-2623-3eb38d5f43a1\">o the bottom of the shirt.</span></p>\n<h6>B Chest</h6>\n<p dir=\"ltr\">Measure yourself around the fullest part of your chest. Keep the tape measure horizontal.</p>",
+        "measurements": [
+          {
+            "type_label": "Length",
+            "values": [
+              {
+                "size": "S",
+                "value": "53.04"
+              },
+              {
+                "size": "M",
+                "value": "56.21"
+              },
+              {
+                "size": "L",
+                "value": "59.39"
+              },
+              {
+                "size": "XL",
+                "value": "61.93"
+              }
+            ],
+            "display_label": "Length"
+          },
+          {
+            "type_label": "Chest",
+            "values": [
+              {
+                "size": "S",
+                "min_value": "71.12",
+                "max_value": "81.28"
+              },
+              {
+                "size": "M",
+                "min_value": "81.28",
+                "max_value": "91.44"
+              },
+              {
+                "size": "L",
+                "min_value": "91.44",
+                "max_value": "96.52"
+              },
+              {
+                "size": "XL",
+                "min_value": "96.52",
+                "max_value": "101.60"
+              }
+            ],
+            "display_label": "Chest"
+          }
+        ],
+        "local_image_url": "/assets/images/size_guides/cat_307_measure_yourself.png",
+        "clean_description": "<div style=\\\"font-weight:700; color:#111827; margin-top:0.5rem; font-size:0.92rem;\\\"><strong>A Length</strong></div> <p>Place the end of the tape beside the collar at the top of the tee (Highest Point Shoulder). Pull the tape measure to the bottom of the shirt.</p> <div style=\\\"font-weight:700; color:#111827; margin-top:0.5rem; font-size:0.92rem;\\\">B Chest</div> <p>Measure yourself around the fullest part of your chest. Keep the tape measure horizontal.</p>",
+        "clean_notice": "<p>Measurements are provided by suppliers.</p> <p>Product measurements may vary by up to 2&Prime; (5 cm).</p>"
+      },
+      {
+        "type": "product_measure",
+        "unit": "cm",
+        "description": "<p dir=\"ltr\">Measurements are provided by our suppliers. Product measurements may vary by up to 2\" (5 cm).</p>\n<p dir=\"ltr\">Pro tip! Measure one of your products at home and compare with the measurements you see in this guide.</p>",
+        "image_url": "https://files.cdn.printful.com/upload/product-measure/b7/b71f8ce5b2d8a2b15d0d99efa45cbbbf_l?v=1652962719",
+        "image_description": "<h6 dir=\"ltr\">A Length</h6>\n<p dir=\"ltr\"><span id=\"docs-internal-guid-a3ac3082-7fff-5f98-2623-3eb38d5f43a1\">Place the end of the tape beside the collar at the top of the tee (Highest Point Shoulder). Pull the tape measure to the bottom of the shirt.</span></p>\n<h6 dir=\"ltr\">B Width</h6>\n<p dir=\"ltr\">Place the end of the tape at the seam under the sleeve and pull the tape measure across the shirt to the seam under the opposite sleeve.</p>",
+        "measurements": [
+          {
+            "type_label": "Length",
+            "values": [
+              {
+                "size": "S",
+                "value": "53.04"
+              },
+              {
+                "size": "M",
+                "value": "56.21"
+              },
+              {
+                "size": "L",
+                "value": "59.39"
+              },
+              {
+                "size": "XL",
+                "value": "61.93"
+              }
+            ],
+            "display_label": "Length"
+          },
+          {
+            "type_label": "Width",
+            "values": [
+              {
+                "size": "S",
+                "value": "38.74"
+              },
+              {
+                "size": "M",
+                "value": "41.28"
+              },
+              {
+                "size": "L",
+                "value": "43.82"
+              },
+              {
+                "size": "XL",
+                "value": "46.36"
+              }
+            ],
+            "display_label": "Width"
+          }
+        ],
+        "local_image_url": "/assets/images/size_guides/cat_307_product_measure.png",
+        "clean_description": "<div style=\\\"font-weight:700; color:#111827; margin-top:0.5rem; font-size:0.92rem;\\\">A Length</div> <p>Place the end of the tape beside the collar at the top of the tee (Highest Point Shoulder). Pull the tape measure to the bottom of the shirt.</p> <div style=\\\"font-weight:700; color:#111827; margin-top:0.5rem; font-size:0.92rem;\\\">B Width</div> <p>Place the end of the tape at the seam under the sleeve and pull the tape measure across the shirt to the seam under the opposite sleeve.</p>",
+        "clean_notice": "<p>Measurements are provided by our suppliers. Product measurements may vary by up to 2\" (5 cm).</p> <p>Pro tip! Measure one of your products at home and compare with the measurements you see in this guide.</p>"
+      }
+    ]
   }
 }

@@ -214,6 +214,20 @@ PRODUCT_METADATA = {
         "male_model_config": {"option_group": "Men's 3", "option": "Right Front", "top": 200, "placements": ["front_large"]},
         "female_model_config": {"option_group": "Women's Lifestyle", "option": "Front", "top": 200, "placements": ["front_large"]},
         "closeup_config": {"option_group": "Zoomed in", "option": "Front", "placements": ["front_large"], "top": 200}
+    },
+    500544398: {  # Bubbles! Youth
+        "slug": "bubbles_youth",
+        "use_display_name_in_stripe": True,
+        "display_name": "Bubbles! Youth Procedural Graphic T-Shirt",
+        "tag": "Mathematical Geometry · Youth Apparel",
+        "description": "Original generative circle packing and procedural bubble membrane geometry rendered with striking modern color contrasts. Printed on soft Bella + Canvas youth cotton tees.",
+        "is_unisex": True,
+        "primary_color": "Black",
+        "male_model_prefix": "model_bubbles_youth_male",
+        "female_model_prefix": "model_bubbles_youth_female",
+        "male_model_config": {"option_group": "Boy's", "option": "Front", "top": 0, "placements": ["front"]},
+        "female_model_config": {"option_group": "Girl's", "option": "Front", "top": 0, "placements": ["front"]},
+        "flat_config": {"option_group": "Flat", "option": "Front", "top": 0, "placements": ["front"]}
     }
 }
 
@@ -324,7 +338,7 @@ def generate_printful_mockups(cat_prod_id, art_file, missing_for_task, cfg, targ
     if not placements:
         if cat_prod_id in (162, 71):
             placements = ["front_large"]
-        elif cat_prod_id == 365:
+        elif cat_prod_id in (365, 307):
             placements = ["front"]
         elif cat_prod_id == 198:
             placements = ["default"]
@@ -333,7 +347,9 @@ def generate_printful_mockups(cat_prod_id, art_file, missing_for_task, cfg, targ
         else:
             placements = ["front_large"]
 
-    if cat_prod_id in (162, 365):
+    if cat_prod_id == 307:
+        area_w, area_h = 1500, 1800
+    elif cat_prod_id in (162, 365):
         area_w, area_h = 1800, 2400
     elif cat_prod_id == 198:
         area_w, area_h = 6975, 6000
@@ -589,7 +605,8 @@ for sp in store_products:
     product_name = sync_prod["name"]
 
     existing_slug, existing_prod_data = existing_by_id.get(pid, (None, {}))
-    prod_slug = existing_slug if existing_slug else slugify(
+    custom_meta = PRODUCT_METADATA.get(pid, {})
+    prod_slug = existing_slug if existing_slug else custom_meta.get("slug") or slugify(
         product_name.replace("Unisex t-shirt", "")
         .replace("Short sleeve tri-blend t-shirt", "")
         .replace("short sleeve t-shirt", "")
@@ -597,7 +614,6 @@ for sp in store_products:
     )
     
     # Custom metadata or sensible defaults
-    custom_meta = PRODUCT_METADATA.get(pid, {})
     display_title = custom_meta.get("display_name", existing_prod_data.get("name", product_name))
     tag = custom_meta.get("tag", existing_prod_data.get("tag", "Original Apparel · Direct Print-on-Demand"))
     description = custom_meta.get("description", existing_prod_data.get("description", f"Original graphic design printed on demand with high-definition inks."))
@@ -844,7 +860,8 @@ for sp in store_products:
             else:
                 prod_id = existing_prod.id if existing_prod else None
                 if not prod_id:
-                    variant_title = f"{product_name} - {color} (Size {size})"
+                    stripe_base_name = display_title if custom_meta.get("use_display_name_in_stripe") else product_name
+                    variant_title = f"{stripe_base_name} - {color} (Size {size})"
                     print(f"  [Creating Product] {variant_title} ({amount_str})...")
 
                     # Create Product in Stripe

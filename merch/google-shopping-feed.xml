@@ -93,6 +93,15 @@ permalink: /merch/google-shopping-feed.xml
           {% assign highlight_2 = 'Printed on premium Bella + Canvas 3001 100% combed ring-spun cotton' %}
           {% assign highlight_3 = 'Designed for fans of fractal math, generative art, and procedural geometry' %}
           {% assign seo_keywords = 'Generative art Apollonian circle packing math t-shirt, procedural geometry fractal graphic tee.' %}
+        {% when 'bubbles_youth' %}
+          {% assign custom_label_0 = 'fractal_geometry' %}
+          {% assign product_type = 'Apparel & Accessories > Clothing > Shirts & Tops > T-Shirts > Youth Math & Generative Art Tees' %}
+          {% assign google_cat = '212' %}
+          {% assign material = '100% Airlume Combed and Ring-Spun Cotton' %}
+          {% assign highlight_1 = 'Original Apollonian circle-packing mathematical geometry youth graphic t-shirt' %}
+          {% assign highlight_2 = 'Printed on soft Bella + Canvas 3001Y 100% combed ring-spun youth cotton' %}
+          {% assign highlight_3 = 'Fun procedural bubble membrane design for kids who love math, science, and art' %}
+          {% assign seo_keywords = 'Kids generative art bubble math t-shirt, youth procedural geometry graphic tee.' %}
         {% when 'one_piece_swimsuit' %}
           {% assign custom_label_0 = 'fractal_geometry' %}
           {% assign product_type = 'Apparel & Accessories > Clothing > Swimwear > One-Piece Swimsuits' %}
@@ -164,7 +173,7 @@ permalink: /merch/google-shopping-feed.xml
       <g:product_highlight>Free US Shipping when you order 2 or more items ($4.79 standard shipping on single items)</g:product_highlight>
       <g:custom_label_0>{{ custom_label_0 }}</g:custom_label_0>
       <g:custom_label_1>{{ prod_slug }}</g:custom_label_1>
-      <g:age_group>adult</g:age_group>
+      <g:age_group>{% if prod_slug == 'bubbles_youth' or prod.garment contains 'Youth' %}kids{% else %}adult{% endif %}</g:age_group>
       <g:gender>{% if prod.is_unisex %}unisex{% else %}female{% endif %}</g:gender>
       <g:color>{{ color_name | xml_escape }}</g:color>
       <g:size>{{ size_name | xml_escape }}</g:size>

@@ -5034,6 +5034,287 @@
     "model_image": "/assets/images/products/model_bubbles.jpg",
     "image": "/assets/images/products/closeup_bubbles_black_heather.jpg"
   },
+  "bubbles_youth": {
+    "id": 500544398,
+    "slug": "bubbles_youth",
+    "name": "Bubbles! Youth Procedural Graphic T-Shirt",
+    "tag": "Mathematical Geometry \u00b7 Youth Apparel",
+    "description": "Original generative circle packing and procedural bubble membrane geometry rendered with striking modern color contrasts. Printed on soft Bella + Canvas youth cotton tees.",
+    "garment": "Bella + Canvas 3001Y Youth Short Sleeve Tee",
+    "colors": {
+      "Black": {
+        "name": "Black",
+        "slug": "black",
+        "image": "/assets/images/products/bubbles_youth_black.jpg",
+        "sizes": {
+          "S": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/cNi8wIf68bfFasu9w243W1r",
+            "product_id": "prod_ViawFtqWUVNKxy",
+            "sync_variant_id": "5675786727"
+          },
+          "M": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/14AdR26zCerRdEG4bI43W1s",
+            "product_id": "prod_ViawebWBULSVzF",
+            "sync_variant_id": "5675786728"
+          },
+          "L": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/28EbIU8HK5VleIK37E43W1t",
+            "product_id": "prod_ViawyHgCY4LGJC",
+            "sync_variant_id": "5675786729"
+          },
+          "XL": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/5kQdR20be0B1446aA643W1u",
+            "product_id": "prod_Viaw60yJpg5Y3p",
+            "sync_variant_id": "5675786730"
+          }
+        },
+        "male_model_image": "/assets/images/products/model_bubbles_youth_male_black.jpg",
+        "female_model_image": "/assets/images/products/model_bubbles_youth_female_black.jpg",
+        "model_image": "/assets/images/products/model_bubbles_youth_male_black.jpg"
+      },
+      "Red": {
+        "name": "Red",
+        "slug": "red",
+        "image": "/assets/images/products/bubbles_youth_red.jpg",
+        "sizes": {
+          "S": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/9B6cMY2jm83t9oqbEa43W1v",
+            "product_id": "prod_ViawDTuLknnmRJ",
+            "sync_variant_id": "5675786731"
+          },
+          "M": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/00wcMY8HK3NdfMO8rY43W1w",
+            "product_id": "prod_ViawoIwqZXGDS2",
+            "sync_variant_id": "5675786732"
+          },
+          "L": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/5kQ5kwbTW1F5eIK8rY43W1x",
+            "product_id": "prod_ViawnHJSgqXyK3",
+            "sync_variant_id": "5675786733"
+          },
+          "XL": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/4gM7sEaPSfvVeIKfUq43W1y",
+            "product_id": "prod_ViawNIOTynQJGL",
+            "sync_variant_id": "5675786734"
+          }
+        },
+        "male_model_image": "/assets/images/products/model_bubbles_youth_male_red.jpg",
+        "female_model_image": "/assets/images/products/model_bubbles_youth_female_red.jpg",
+        "model_image": "/assets/images/products/model_bubbles_youth_male_red.jpg"
+      },
+      "True Royal": {
+        "name": "True Royal",
+        "slug": "true_royal",
+        "image": "/assets/images/products/bubbles_youth_true_royal.jpg",
+        "sizes": {
+          "S": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/6oUaEQgaccjJ0RUfUq43W1z",
+            "product_id": "prod_ViawX7mc4kmtG6",
+            "sync_variant_id": "5675786735"
+          },
+          "M": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/aFa00c2jm3Nd8kmaA643W1A",
+            "product_id": "prod_ViawK9Mi3bIlt8",
+            "sync_variant_id": "5675786736"
+          },
+          "L": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/bJebIUaPS97xasudMi43W1B",
+            "product_id": "prod_ViawDcoE13GuVJ",
+            "sync_variant_id": "5675786737"
+          },
+          "XL": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/eVqcMY2jm0B1cAC7nU43W1C",
+            "product_id": "prod_ViawAPqkIB3mU2",
+            "sync_variant_id": "5675786738"
+          }
+        },
+        "male_model_image": "/assets/images/products/model_bubbles_youth_male_true_royal.jpg",
+        "female_model_image": "/assets/images/products/model_bubbles_youth_female_true_royal.jpg",
+        "model_image": "/assets/images/products/model_bubbles_youth_male_true_royal.jpg"
+      },
+      "Berry": {
+        "name": "Berry",
+        "slug": "berry",
+        "image": "/assets/images/products/bubbles_youth_berry.jpg",
+        "sizes": {
+          "S": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/fZu7sEe24bfF44623A43W1D",
+            "product_id": "prod_ViawW9DtaYoNGP",
+            "sync_variant_id": "5675786739"
+          },
+          "M": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/4gM5kwaPSerRgQS7nU43W1E",
+            "product_id": "prod_Viaw4KQrI5pOwF",
+            "sync_variant_id": "5675786740"
+          },
+          "L": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/4gMaEQ6zCerRbwy0Zw43W1F",
+            "product_id": "prod_ViawHBjbz8QAjE",
+            "sync_variant_id": "5675786741"
+          },
+          "XL": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/cNi5kw1fierRfMO23A43W1G",
+            "product_id": "prod_ViawghMymxf769",
+            "sync_variant_id": "5675786742"
+          }
+        },
+        "male_model_image": "/assets/images/products/model_bubbles_youth_male_berry.jpg",
+        "female_model_image": "/assets/images/products/model_bubbles_youth_female_berry.jpg",
+        "model_image": "/assets/images/products/model_bubbles_youth_male_berry.jpg"
+      },
+      "Heather Forest": {
+        "name": "Heather Forest",
+        "slug": "heather_forest",
+        "image": "/assets/images/products/bubbles_youth_heather_forest.jpg",
+        "sizes": {
+          "S": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/cNi00c7DG6ZpgQSbEa43W1H",
+            "product_id": "prod_Viawhmjww38R53",
+            "sync_variant_id": "5675786743"
+          },
+          "M": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/14A7sE0beerR7gigYu43W1I",
+            "product_id": "prod_ViawlZarvkZB6x",
+            "sync_variant_id": "5675786744"
+          },
+          "L": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/9B69AM9LOdnN446cIe43W1J",
+            "product_id": "prod_ViawOh8lHbv5g2",
+            "sync_variant_id": "5675786745"
+          },
+          "XL": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/00wfZa3nq1F5asu8rY43W1K",
+            "product_id": "prod_Viawj9KjGuiYZH",
+            "sync_variant_id": "5675786746"
+          }
+        },
+        "male_model_image": "/assets/images/products/model_bubbles_youth_male_heather_forest.jpg",
+        "female_model_image": "/assets/images/products/model_bubbles_youth_female_heather_forest.jpg",
+        "model_image": "/assets/images/products/model_bubbles_youth_male_heather_forest.jpg"
+      },
+      "Kelly": {
+        "name": "Kelly",
+        "slug": "kelly",
+        "image": "/assets/images/products/bubbles_youth_kelly.jpg",
+        "sizes": {
+          "S": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/9B6bIU5vy83tdEGeQm43W1L",
+            "product_id": "prod_Viawieut0jd7lf",
+            "sync_variant_id": "5675786747"
+          },
+          "M": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/7sY8wI8HKdnN8km8rY43W1M",
+            "product_id": "prod_Viawf2rWH5nFu9",
+            "sync_variant_id": "5675786748"
+          },
+          "L": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/5kQ5kw9LOcjJ446gYu43W1N",
+            "product_id": "prod_ViawzROWFtQRJy",
+            "sync_variant_id": "5675786749"
+          },
+          "XL": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/28E14g0be83t6cebEa43W1O",
+            "product_id": "prod_ViawyHUf8T4yIW",
+            "sync_variant_id": "5675786750"
+          }
+        },
+        "male_model_image": "/assets/images/products/model_bubbles_youth_male_kelly.jpg",
+        "female_model_image": "/assets/images/products/model_bubbles_youth_female_kelly.jpg",
+        "model_image": "/assets/images/products/model_bubbles_youth_male_kelly.jpg"
+      },
+      "Heather Columbia Blue": {
+        "name": "Heather Columbia Blue",
+        "slug": "heather_columbia_blue",
+        "image": "/assets/images/products/bubbles_youth_heather_columbia_blue.jpg",
+        "sizes": {
+          "S": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/dRmeV6f68fvV1VY9w243W1P",
+            "product_id": "prod_ViawbbutNeT5vP",
+            "sync_variant_id": "5675786751"
+          },
+          "M": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/00wfZa5vygzZ1VY0Zw43W1Q",
+            "product_id": "prod_ViawEN71Ef7Yvi",
+            "sync_variant_id": "5675786752"
+          },
+          "L": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/aFacMYaPS0B18km6jQ43W1R",
+            "product_id": "prod_ViaxofYVynfmof",
+            "sync_variant_id": "5675786753"
+          },
+          "XL": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/aFabIUbTW1F51VY23A43W1S",
+            "product_id": "prod_ViaxkQBKWadiaX",
+            "sync_variant_id": "5675786754"
+          }
+        },
+        "male_model_image": "/assets/images/products/model_bubbles_youth_male_heather_columbia_blue.jpg",
+        "female_model_image": "/assets/images/products/model_bubbles_youth_female_heather_columbia_blue.jpg",
+        "model_image": "/assets/images/products/model_bubbles_youth_male_heather_columbia_blue.jpg"
+      }
+    },
+    "is_unisex": true,
+    "male_model_image": "/assets/images/products/model_bubbles_youth_male.jpg",
+    "female_model_image": "/assets/images/products/model_bubbles_youth_female.jpg",
+    "model_image": "/assets/images/products/model_bubbles_youth_male.jpg",
+    "image": "/assets/images/products/bubbles_youth_black.jpg"
+  },
   "long_peak_topographic_t_shirt_unisex_elevation_graphic_tee": {
     "id": 499250005,
     "slug": "long_peak_topographic_t_shirt_unisex_elevation_graphic_tee",
