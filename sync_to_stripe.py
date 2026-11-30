@@ -228,6 +228,20 @@ PRODUCT_METADATA = {
         "male_model_config": {"option_group": "Boy's", "option": "Front", "top": 0, "placements": ["front"]},
         "female_model_config": {"option_group": "Girl's", "option": "Front", "top": 0, "placements": ["front"]},
         "flat_config": {"option_group": "Flat", "option": "Front", "top": 0, "placements": ["front"]}
+    },
+    500826632: {  # Mount Whitney Youth
+        "slug": "mount_whitney_youth",
+        "use_display_name_in_stripe": True,
+        "display_name": "Mount Whitney Ridgelines Youth Elevation Graphic T-Shirt",
+        "tag": "California Peaks · Youth Apparel",
+        "description": "Stacked algorithmic ridgeline contours of California's highest summit (14,505 ft). Printed on soft Bella + Canvas youth cotton tees.",
+        "is_unisex": True,
+        "primary_color": "Black",
+        "male_model_prefix": "model_whitney_youth_male",
+        "female_model_prefix": "model_whitney_youth_female",
+        "male_model_config": {"option_group": "Boy's", "option": "Front", "top": 0, "placements": ["front"]},
+        "female_model_config": {"option_group": "Girl's", "option": "Front", "top": 0, "placements": ["front"]},
+        "flat_config": {"option_group": "Flat", "option": "Front", "top": 0, "placements": ["front"]}
     }
 }
 

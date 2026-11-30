@@ -21,6 +21,15 @@ permalink: /merch/google-shopping-feed.xml
           {% assign highlight_2 = 'Printed on premium Bella + Canvas 3001 100% combed ring-spun cotton' %}
           {% assign highlight_3 = 'Ideal gift for Sierra Nevada hikers, JMT backpackers, and California 14er climbers' %}
           {% assign seo_keywords = 'Mt Whitney 14,505 ft Sierra Nevada 14er hiking t-shirt, John Muir Trail (JMT) High Sierra summit graphic tee, California mountain elevation topography gift for hikers and backpackers.' %}
+        {% when 'mount_whitney_youth' %}
+          {% assign custom_label_0 = 'california_peaks' %}
+          {% assign product_type = 'Apparel & Accessories > Clothing > Shirts & Tops > T-Shirts > Youth California Mountain Elevation Tees' %}
+          {% assign google_cat = '212' %}
+          {% assign material = '100% Airlume Combed and Ring-Spun Cotton' %}
+          {% assign highlight_1 = 'Mount Whitney (14,505 ft) 3D USGS topographic elevation ridgeline youth graphic tee' %}
+          {% assign highlight_2 = 'Printed on soft Bella + Canvas 3001Y 100% combed ring-spun youth cotton' %}
+          {% assign highlight_3 = 'Great gift for young Sierra Nevada hikers, junior rangers, and outdoor explorers' %}
+          {% assign seo_keywords = 'Kids Mt Whitney 14,505 ft Sierra Nevada hiking t-shirt, youth California mountain elevation topography graphic tee.' %}
         {% when 'north_palisade_glaciated_af_' %}
           {% assign custom_label_0 = 'california_peaks' %}
           {% assign product_type = 'Apparel & Accessories > Clothing > Shirts & Tops > T-Shirts > California Mountain Elevation Tees' %}

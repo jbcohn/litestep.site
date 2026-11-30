@@ -5034,6 +5034,249 @@
     "model_image": "/assets/images/products/model_bubbles.jpg",
     "image": "/assets/images/products/closeup_bubbles_black_heather.jpg"
   },
+  "mount_whitney_youth": {
+    "id": 500826632,
+    "slug": "mount_whitney_youth",
+    "name": "Mount Whitney Ridgelines Youth Elevation Graphic T-Shirt",
+    "tag": "California Peaks \u00b7 Youth Apparel",
+    "description": "Stacked algorithmic ridgeline contours of California's highest summit (14,505 ft). Printed on soft Bella + Canvas youth cotton tees.",
+    "garment": "Bella + Canvas 3001Y Youth Short Sleeve Tee",
+    "colors": {
+      "Black": {
+        "name": "Black",
+        "slug": "black",
+        "image": "/assets/images/products/mount_whitney_youth_black.jpg",
+        "sizes": {
+          "S": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/fZu6oA6zCgzZdEG9w243W1T",
+            "product_id": "prod_VinjWiCPkKPVEk",
+            "sync_variant_id": "5677634681"
+          },
+          "M": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/00weV6aPS4Rh4466jQ43W1U",
+            "product_id": "prod_VinjjvVwUyccCD",
+            "sync_variant_id": "5677634682"
+          },
+          "L": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/4gM14gcY0dnNasu4bI43W1V",
+            "product_id": "prod_VinjHWi0XpS5L7",
+            "sync_variant_id": "5677634683"
+          },
+          "XL": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/00w6oAbTW3Nd58adMi43W1W",
+            "product_id": "prod_Vinjh1dBxUuU4p",
+            "sync_variant_id": "5677634684"
+          }
+        },
+        "male_model_image": "/assets/images/products/model_whitney_youth_male_black.jpg",
+        "female_model_image": "/assets/images/products/model_whitney_youth_female_black.jpg",
+        "model_image": "/assets/images/products/model_whitney_youth_male_black.jpg"
+      },
+      "Maroon": {
+        "name": "Maroon",
+        "slug": "maroon",
+        "image": "/assets/images/products/mount_whitney_youth_maroon.jpg",
+        "sizes": {
+          "S": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/dRm9AM3nqcjJdEGeQm43W1X",
+            "product_id": "prod_Vinj8BZzgNCDK7",
+            "sync_variant_id": "5677634685"
+          },
+          "M": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/28E7sE8HKabB6ce9w243W1Y",
+            "product_id": "prod_Vinj7VZLRa8ilp",
+            "sync_variant_id": "5677634686"
+          },
+          "L": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/bJe4gs9LO4RheIKcIe43W1Z",
+            "product_id": "prod_VinjpAiSaH5LAG",
+            "sync_variant_id": "5677634687"
+          },
+          "XL": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/3cI4gsaPS6Zp1VYdMi43W20",
+            "product_id": "prod_VinjCuoaVPw0J4",
+            "sync_variant_id": "5677634688"
+          }
+        },
+        "male_model_image": "/assets/images/products/model_whitney_youth_male_maroon.jpg",
+        "female_model_image": "/assets/images/products/model_whitney_youth_female_maroon.jpg",
+        "model_image": "/assets/images/products/model_whitney_youth_male_maroon.jpg"
+      },
+      "Red": {
+        "name": "Red",
+        "slug": "red",
+        "image": "/assets/images/products/mount_whitney_youth_red.jpg",
+        "sizes": {
+          "S": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/7sYfZa8HK6Zp1VYdMi43W21",
+            "product_id": "prod_Vinja9XF9hBvwS",
+            "sync_variant_id": "5677634689"
+          },
+          "M": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/bJeaEQ9LO97x7gi6jQ43W22",
+            "product_id": "prod_VinjaWG9AyskYP",
+            "sync_variant_id": "5677634690"
+          },
+          "L": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/5kQ8wI8HK5Vl58afUq43W23",
+            "product_id": "prod_Vinj4Pk4rZq9Tq",
+            "sync_variant_id": "5677634691"
+          },
+          "XL": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/6oUfZa5vycjJdEG37E43W24",
+            "product_id": "prod_Vinj21cIO5RdwM",
+            "sync_variant_id": "5677634692"
+          }
+        },
+        "male_model_image": "/assets/images/products/model_whitney_youth_male_red.jpg",
+        "female_model_image": "/assets/images/products/model_whitney_youth_female_red.jpg",
+        "model_image": "/assets/images/products/model_whitney_youth_male_red.jpg"
+      },
+      "True Royal": {
+        "name": "True Royal",
+        "slug": "true_royal",
+        "image": "/assets/images/products/mount_whitney_youth_true_royal.jpg",
+        "sizes": {
+          "S": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/aFa5kwbTW4Rh4466jQ43W25",
+            "product_id": "prod_Vinj0YGUPsWhyR",
+            "sync_variant_id": "5677634693"
+          },
+          "M": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/bJe9AM6zC0B158adMi43W26",
+            "product_id": "prod_VinjG4aNDveDPg",
+            "sync_variant_id": "5677634694"
+          },
+          "L": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/8x26oAe246Zp7gigYu43W27",
+            "product_id": "prod_VinjSJE3zpooYe",
+            "sync_variant_id": "5677634695"
+          },
+          "XL": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/7sYaEQ0be2J958abEa43W28",
+            "product_id": "prod_VinjMJnTGwn11x",
+            "sync_variant_id": "5677634696"
+          }
+        },
+        "male_model_image": "/assets/images/products/model_whitney_youth_male_true_royal.jpg",
+        "female_model_image": "/assets/images/products/model_whitney_youth_female_true_royal.jpg",
+        "model_image": "/assets/images/products/model_whitney_youth_male_true_royal.jpg"
+      },
+      "Heather Columbia Blue": {
+        "name": "Heather Columbia Blue",
+        "slug": "heather_columbia_blue",
+        "image": "/assets/images/products/mount_whitney_youth_heather_columbia_blue.jpg",
+        "sizes": {
+          "S": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/bJe4gse24gzZeIKeQm43W29",
+            "product_id": "prod_Vinj1WPXB36MHk",
+            "sync_variant_id": "5677634697"
+          },
+          "M": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/00weV66zCabBdEG8rY43W2a",
+            "product_id": "prod_Vinj8a4IakmTKJ",
+            "sync_variant_id": "5677634698"
+          },
+          "L": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/cNiaEQcY0cjJ7gi5fM43W2b",
+            "product_id": "prod_Vinj2tssaReWTm",
+            "sync_variant_id": "5677634699"
+          },
+          "XL": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/28E8wI5vybfF58a5fM43W2c",
+            "product_id": "prod_VinjOsNgcxc8tU",
+            "sync_variant_id": "5677634700"
+          }
+        },
+        "male_model_image": "/assets/images/products/model_whitney_youth_male_heather_columbia_blue.jpg",
+        "female_model_image": "/assets/images/products/model_whitney_youth_female_heather_columbia_blue.jpg",
+        "model_image": "/assets/images/products/model_whitney_youth_male_heather_columbia_blue.jpg"
+      },
+      "Athletic Heather": {
+        "name": "Athletic Heather",
+        "slug": "athletic_heather",
+        "image": "/assets/images/products/mount_whitney_youth_athletic_heather.jpg",
+        "sizes": {
+          "S": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/28E9AM4rucjJasu0Zw43W2d",
+            "product_id": "prod_VinjUMYDPq5Pxn",
+            "sync_variant_id": "5677634701"
+          },
+          "M": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/9B68wI4rugzZgQScIe43W2e",
+            "product_id": "prod_VinjPpxLkg844p",
+            "sync_variant_id": "5677634702"
+          },
+          "L": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/eVqfZa5vybfFbwy9w243W2f",
+            "product_id": "prod_VinjVhNUWKgMj7",
+            "sync_variant_id": "5677634703"
+          },
+          "XL": {
+            "price": "$19.50",
+            "price_cents": 1950,
+            "url": "https://buy.stripe.com/fZu00c2jmcjJeIK0Zw43W2g",
+            "product_id": "prod_VinjLxPaucmi1p",
+            "sync_variant_id": "5677634704"
+          }
+        },
+        "male_model_image": "/assets/images/products/model_whitney_youth_male_athletic_heather.jpg",
+        "female_model_image": "/assets/images/products/model_whitney_youth_female_athletic_heather.jpg",
+        "model_image": "/assets/images/products/model_whitney_youth_male_athletic_heather.jpg"
+      }
+    },
+    "is_unisex": true,
+    "male_model_image": "/assets/images/products/model_whitney_youth_male.jpg",
+    "female_model_image": "/assets/images/products/model_whitney_youth_female.jpg",
+    "model_image": "/assets/images/products/model_whitney_youth_male.jpg",
+    "image": "/assets/images/products/mount_whitney_youth_black.jpg"
+  },
   "bubbles_youth": {
     "id": 500544398,
     "slug": "bubbles_youth",
