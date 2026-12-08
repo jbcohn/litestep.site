@@ -8,6 +8,74 @@ hero_image: /assets/images/paragliding_dolomites_gaggle.jpg
 
 <div class="projects-list">
 
+  <!-- ================= POD RACER (GAGGLE LAB) ================= -->
+  <section id="pod-racer" style="margin-bottom: 3.5rem;">
+    <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0.5rem;">
+      <h2 style="margin-top: 0; border: none; padding: 0;">Pod Racer — Interactive Paragliding Race Sim</h2>
+      <div class="button-group">
+        <a href="https://gaggle-lab.jbcohn.workers.dev/" target="_blank" rel="noopener" class="btn btn-primary" style="font-size: 0.9rem; padding: 0.45rem 0.9rem;">
+          🪂 Launch Pod Racer &rarr;
+        </a>
+      </div>
+    </div>
+
+    <div class="readability-box">
+      <p>
+        A real-time 2D/3D paragliding cross-country race simulator and tactical gaggle trainer. Fly against AI competitors or join multiplayer races over satellite terrain with live vario telemetry, dynamic thermals, speed-bar control, and XCTrack-style cockpit instruments.
+      </p>
+    </div>
+
+    <div style="margin: 1.5rem 0; text-align: center;">
+      <img src="{{ '/assets/images/pod_racer.png' | relative_url }}" alt="Pod Racer 3D and 2D Split-Screen Paragliding Race Simulator" style="width: 100%; max-height: 520px; object-fit: contain; background: #0b0f17; border-radius: var(--radius-md); border: 1px solid var(--border-color); box-shadow: var(--shadow-sm);">
+    </div>
+
+    <div class="readability-box">
+      <ul>
+        <li><strong>Split 3D &amp; 2D Tactical Views</strong>: Toggle between 3D satellite/topo terrain (with Orbit &amp; Chase cameras and 1.5&times; relief scaling), 2D turnpoint cylinder map, or side-by-side split view.</li>
+        <li><strong>Real-Time Flight Deck &amp; Cockpit</strong>: Live TE vario, AGL/MSL altitude, ground/airspeed, speed-to-start, wind vector, speed-bar percentage slider, and 10:1 glide-to-goal sideview profile.</li>
+        <li><strong>Thermaling &amp; Gaggle Strategy</strong>: Engage thermal mode, follow surrounding pilots in the gaggle, and race real competition tasks (including El Pe&ntilde;&oacute;n) at 1&times;–20&times; simulation speeds.</li>
+        <li><strong>Multiplayer &amp; Live Scoreboard</strong>: Hosted on Cloudflare Workers with live race results, account tracking, and multiplayer sessions.</li>
+      </ul>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- ================= SPELLBEE ================= -->
+  <section id="spellbee" style="margin-bottom: 3.5rem;">
+    <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0.5rem;">
+      <h2 style="margin-top: 0; border: none; padding: 0;">SpellBee — Adaptive Audio Spelling Bee</h2>
+      <div class="button-group">
+        <a href="https://jbcohn.github.io/spelling-bee/" target="_blank" rel="noopener" class="btn btn-primary" style="font-size: 0.9rem; padding: 0.45rem 0.9rem;">
+          🐝 Launch SpellBee &rarr;
+        </a>
+        <a href="https://github.com/jbcohn/spelling-bee" target="_blank" rel="noopener" class="btn btn-secondary" style="font-size: 0.85rem; padding: 0.45rem 0.75rem;">
+          GitHub Source
+        </a>
+      </div>
+    </div>
+
+    <div class="readability-box">
+      <p>
+        An audio-first Progressive Web App (PWA) for spelling bee practice. Speaks each word aloud, checks spelling with character-by-character visual feedback, and uses an adaptive spaced-repetition algorithm to re-quiz missed words until mastered.
+      </p>
+    </div>
+
+    <div style="margin: 1.5rem 0; text-align: center;">
+      <img src="{{ '/assets/images/spellbee.png' | relative_url }}" alt="SpellBee Adaptive Audio Spelling Bee Practice Interface" style="width: 100%; max-height: 520px; object-fit: contain; background: #141829; border-radius: var(--radius-md); border: 1px solid var(--border-color); box-shadow: var(--shadow-sm);">
+    </div>
+
+    <div class="readability-box">
+      <ul>
+        <li><strong>Audio-First Practice</strong>: Web Speech Synthesis with normal and slower enunciation, example sentences, definitions, and first-letter hints.</li>
+        <li><strong>Adaptive Spaced Repetition</strong>: Tracks Mastered, Learning, To Fix, and Streak metrics, immediately re-queuing missed words and requiring muscle-memory retyping.</li>
+        <li><strong>Custom Word Lists &amp; Offline PWA</strong>: Includes built-in practice lists plus custom list creation, JSON import/export, and offline Service Worker support for phones and tablets.</li>
+      </ul>
+    </div>
+  </section>
+
+  <hr>
+
   <!-- ================= LITESTEP VJ ================= -->
   <section id="litestep-vj" style="margin-bottom: 3.5rem;">
     <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0.5rem;">
