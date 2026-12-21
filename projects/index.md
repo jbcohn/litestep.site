@@ -26,7 +26,7 @@ hero_image: /assets/images/paragliding_dolomites_gaggle.jpg
     </div>
 
     <div style="margin: 1.5rem 0; text-align: center;">
-      <img src="{{ '/assets/images/pod_racer.png' | relative_url }}" alt="Pod Racer 3D and 2D Split-Screen Paragliding Race Simulator" style="width: 100%; max-height: 520px; object-fit: contain; background: #0b0f17; border-radius: var(--radius-md); border: 1px solid var(--border-color); box-shadow: var(--shadow-sm);">
+      <img src="{{ '/assets/images/pod_racer.jpg' | relative_url }}" alt="Pod Racer 3D and 2D Split-Screen Paragliding Race Simulator" style="width: 100%; max-height: 520px; object-fit: contain; background: #0b0f17; border-radius: var(--radius-md); border: 1px solid var(--border-color); box-shadow: var(--shadow-sm);">
     </div>
 
     <div class="readability-box">
